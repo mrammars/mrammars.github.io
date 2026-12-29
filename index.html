@@ -330,8 +330,7 @@ html[data-theme="light"] .icon-moon { display: block; }
   font-size: clamp(1.02rem, 2.1vw, 1.24rem); line-height: 1.45; color: var(--text);
 }
 .hero-role { text-wrap: balance; }
-.hero-role .tech { display: inline-block; white-space: nowrap; }
-.hero-role .sep { color: var(--accent); margin-inline: .15rem; }
+.hero-role .tech { display: inline-block; white-space: nowrap; font-size: .88em; line-height: 1.5; margin-top: .25rem; color: var(--text-soft); }
 
 .hero-lead { margin-top: 1.2rem; max-width: 56ch; color: var(--muted); font-size: clamp(1rem, 1.35vw, 1.06rem); line-height: 1.7; }
 
@@ -641,7 +640,6 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
 
 @media (max-width: 640px) {
   .section-kicker, .card-kicker, .spec-list dt { font-size: .78rem; }
-  .hero-role .tech { display: block; font-size: .9rem; line-height: 1.5; margin-top: .3rem; }
   .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .brand-name { display: none; }
 }
@@ -826,7 +824,7 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
       <div class="hero-copy">
         <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span>Open to new roles<span class="eyebrow-extra"> · one month notice</span></span></p>
         <h1 id="hero-title">Mohd Ammar<span class="accent-dot" aria-hidden="true">.</span></h1>
-        <p class="hero-role">Frontend Developer <span class="sep" aria-hidden="true">—</span> <span class="tech">Vue.js · Tailwind CSS · JavaScript (ES6+)</span></p>
+        <p class="hero-role">Frontend Developer<br><span class="tech">Vue.js · Tailwind CSS · JavaScript (ES6+)</span></p>
         <p class="hero-lead">6 years building production web applications. Currently migrating legacy CodeIgniter pages to Vue.js at Vettersoftware (DaySmart Vet) — Twilio SMS, live SMS status over sockets, and front-end features in Vue.js and Tailwind CSS. Strong interest in data analysis and applied AI.</p>
         <ul class="chips" role="list" aria-label="At a glance">
           <li class="chip">Kuala Terengganu, Malaysia</li>
@@ -1247,6 +1245,10 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
           <a class="btn btn-primary" href="mailto:ammar.saifulbahri96@gmail.com">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
             Email me
+          </a>
+          <a class="btn" href="Mohd-Ammar-Resume.pdf" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6m-3 3 3 3 3-3"/></svg>
+            Résumé (PDF)
           </a>
           <a class="btn" href="tel:+60136368473">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.5 16.9v2.9a2 2 0 0 1-2.2 2 19.6 19.6 0 0 1-8.5-3 19.3 19.3 0 0 1-6-6 19.6 19.6 0 0 1-3-8.6 2 2 0 0 1 2-2.2h2.9a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1l-1.2 1.2a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2.1z"/></svg>
